@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "target": "Machine failure",
+  "feat_originales": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "feat_fisicas": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]",
+    "Delta T [K]",
+    "Power [W]",
+    "Strain [minNm]"
+  ]
+}
